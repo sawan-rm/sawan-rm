@@ -129,13 +129,13 @@ Explore my repositories for backend development, Django applications, Python exp
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sawan-rm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=7B2CFF&text_color=FFFFFF&rank_icon=github" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sawan-rm&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=7B2CFF&text_color=FFFFFF&rank_icon=github&cache_seconds=1800" />
 
-<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=sawan-rm&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00C8&currStreakLabel=00F5FF" />
+<img width="49%" src="https://github-readme-streak-stats.demolab.com?user=sawan-rm&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=FF00C8&currStreakLabel=00F5FF&v=2" />
 
 <br/>
 
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sawan-rm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF&langs_count=8"/>
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sawan-rm&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF&langs_count=8&cache_seconds=1800"/>
 
 </div>
 
